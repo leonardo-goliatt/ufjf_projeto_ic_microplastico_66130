@@ -1,0 +1,175 @@
+Sample,unit_raw,n,factor,harmonised_unit,unit_basis,excl_reason
+Sediments,items/kg (sediment),11,1.0,items kg-1 dw,converted,
+Sediments,items/kg dw (sediment),11,1.0,items kg-1 dw,converted,
+Sediments,particles/kg dw (sediment),11,1.0,items kg-1 dw,converted,
+Sediments,particles/kg (sediment),7,1.0,items kg-1 dw,converted,
+Sediments,MP/kg dry sediment (microscopy count),4,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg (sediment),4,1.0,items kg-1 dw,converted,
+Sediments,items/kg dry weight (sediment),4,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg dry weight (sediment),3,1.0,items kg-1 dw,converted,
+Sediments,"items/kg (sediment, median)",3,1.0,items kg-1 dw,converted,
+Sediments,particles/kg dry sediment,3,1.0,items kg-1 dw,converted,
+Sediments,particles/kg dry weight (dwt) sediment,3,1.0,items kg-1 dw,converted,
+Sediments,particles/kg dry weight (shoreline sediment),3,1.0,items kg-1 dw,converted,
+Sediments,MP/kg (sediment),2,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg d.w. (sediment),2,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg dw (sediment),2,1.0,items kg-1 dw,converted,
+Sediments,items/kg (fluvial sediment),2,1.0,items kg-1 dw,converted,
+Sediments,"n/kg dm (sediment, dry mass)",2,1.0,items kg-1 dw,converted,
+Sediments,n/kg dw (sediment),2,1.0,items kg-1 dw,converted,
+Sediments,particles/g (sediment),2,1000.0,items kg-1 dw,converted,
+Sediments,particles/g dw (sediment),2,1000.0,items kg-1 dw,converted,
+Sediments,"particles/kg (sediment, dry weight)",2,1.0,items kg-1 dw,converted,
+Sediments,MP particles/g (sediment),1,1000.0,items kg-1 dw,converted,
+Sediments,"MP/kg (fluvial sediment; Tamor basin, across R0/R1/R2 deposition zones)",1,1.0,items kg-1 dw,converted,
+Sediments,MP/kg (riverbed sediment),1,1.0,items kg-1 dw,converted,
+Sediments,MP/kg dry sediment,1,1.0,items kg-1 dw,converted,
+Sediments,MP/kg sediment dry weight,1,1.0,items kg-1 dw,converted,
+Sediments,MPs/g dw (surface sediment),1,1000.0,items kg-1 dw,converted,
+Sediments,"MPs/kg (river shoreline sediment, median)",1,1.0,items kg-1 dw,converted,
+Sediments,"MPs/kg (riverbed sediment, median)",1,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg (surface sediment),1,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg d.w. (river-bank sediment),1,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg dry sediment (river shore sediment),1,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg dry weight (coastal sediment),1,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg dw (beach sand),1,1.0,items kg-1 dw,converted,
+Sediments,MPs/kg dw (riverbed sediment),1,1.0,items kg-1 dw,converted,
+Sediments,"N kg-1 dw (items/kg dry weight, mangrove sediment)",1,1.0,items kg-1 dw,converted,
+Sediments,items/g d.w. (sediment),1,1000.0,items kg-1 dw,converted,
+Sediments,items/g dried weight (sediment),1,1000.0,items kg-1 dw,converted,
+Sediments,items/kg (bed load sediment),1,1.0,items kg-1 dw,converted,
+Sediments,items/kg (floodplain sediment),1,1.0,items kg-1 dw,converted,
+Sediments,"items/kg (subtidal sediment, Sado estuary st1)",1,1.0,items kg-1 dw,converted,
+Sediments,items/kg dried weight (sediment),1,1.0,items kg-1 dw,converted,
+Sediments,items/kg dry sediment,1,1.0,items kg-1 dw,converted,
+Sediments,"items/kg dry sediment (SURFACE layer, 0-5 cm; site range and mean over 15 sites F1-F15)",1,1.0,items kg-1 dw,converted,
+Sediments,items/kg dry sediment (samples dried at 70 C to constant weight before analysis),1,1.0,items kg-1 dw,converted,
+Sediments,items/kg dry weight (river bed sediment),1,1.0,items kg-1 dw,converted,
+Sediments,items/kg dry weight (surface stream sediment),1,1.0,items kg-1 dw,converted,
+Sediments,microplastics/kg (sediment),1,1.0,items kg-1 dw,converted,
+Sediments,"n kg-1 (items per kg of oven-dried sediment; measured/observed, not modelled)",1,1.0,items kg-1 dw,converted,
+Sediments,n/g (sediment),1,1000.0,items kg-1 dw,converted,
+Sediments,"n/kg (items/kg, sediment; dried at 60 C to constant mass, 50 g sub-sample)",1,1.0,items kg-1 dw,converted,
+Sediments,n/kg (sediment),1,1.0,items kg-1 dw,converted,
+Sediments,"n/kg dw (items/kg dry weight, bank sediment 0-5 cm)",1,1.0,items kg-1 dw,converted,
+Sediments,n/kg dw (surface sediment),1,1.0,items kg-1 dw,converted,
+Sediments,"particles (MPs)/kg sediment (riverbank, 0-2 cm; sediment oven-dried at 60 degC, but dry-weight basis not stated explicitly)",1,1.0,items kg-1 dw,converted,
+Sediments,"particles.kg-1 dry weight (dw) of riverbank surface sediment 0-5 cm; single replicate per site, n = 12 sites",1,1.0,items kg-1 dw,converted,
+Sediments,particles/100 g dry weight sediment (0-10 cm core depth),1,10.0,items kg-1 dw,converted,
+Sediments,"particles/g (sediment, dry weight basis)",1,1000.0,items kg-1 dw,converted,
+Sediments,"particles/kg (sediment, dried at 90 C before 50 g subsampling)",1,1.0,items kg-1 dw,converted,
+Sediments,particles/kg dry weight (dw) sediment,1,1.0,items kg-1 dw,converted,
+Sediments,particles/kg ww (sediment),1,1.0,items kg-1 dw,converted,
+Sediments,pieces/kg dw (sediment),1,1.0,items kg-1 dw,converted,
+Sediments,particles/500 g dry sediment (authors report bare counts; 500 g oven-dried sediment processed per replicate per Methods - multiply by 2 for particles/kg dw),3,,(not converted),excluded,not_normalised
+Sediments,items/kg of sediment (2000 cm3 ~ 2 kg per sample; wet/dry basis not stated),2,,(not converted),excluded,not_normalised
+Sediments,fragments/g dry sediment,1,,(not converted),excluded,partial_subset
+Sediments,"items kg-1 dry weight (d.w.) of SURFACE sediment layer 1-15 cm, northern bank; n = 12 stations. Mass-based equivalent for the same layer: 17.1 +/- 20.7 mg kg-1 d.w. (range 0-55.7)",1,,(not converted),excluded,mass_based
+Sediments,"items kg-1 dry weight (d.w.) of SURFACE sediment layer 1-15 cm, southern bank; n = 12 stations. Mass-based equivalent for the same layer: 20.3 +/- 10.8 mg kg-1 d.w. (range 4.4-34.3)",1,,(not converted),excluded,mass_based
+Sediments,"items/kg (estuary sediment; MULCH-FILM-DERIVED MPs (MPMF) only, not total MPs)",1,,(not converted),excluded,partial_subset
+Sediments,"items/kg dw (sediment, anthropogenic particles)",1,,(not converted),excluded,not_microplastic
+Sediments,"items/m2 (MPs per unit streambed area, 0-3 cm core depth) - values shown ONLY in Fig. 3, not reported numerically; authors state they are minimum values",1,,(not converted),excluded,per_area
+Sediments,items/m2 (sediment),1,,(not converted),excluded,per_area
+Sediments,microfibers/kg dw (sediment),1,,(not converted),excluded,partial_subset
+Sediments,"particles per sample (counts, NOT normalized to mass)",1,,(not converted),excluded,not_normalised
+Sediments,"particles/kg (sediment; spheres, count-based)",1,,(not converted),excluded,partial_subset
+Sediments,pellets/m3 sediment (pre-production pellets only),1,,(not converted),excluded,partial_subset
+Sediments,total counts only (156 MP in 25 sediment samples; not normalized),1,,(not converted),excluded,not_normalised
+Sediments,"ug/g dw sediment (sum of 7 polymers, mass-based)",1,,(not converted),excluded,mass_based
+Sediments,,69,,(not converted),no_unit_metadata,
+Sediments,MPs/m3 (hyporheic sediment),1,,(not converted),unparsed,
+Sediments,items/L of resuspended sediment-water mixture (settled microplastics),1,,(not converted),unparsed,
+Shore Sediments,,1,,(not converted),no_unit_metadata,
+Water,items/m3 (surface water),19,1.0,items m-3,converted,
+Water,particles/m3 (surface water),16,1.0,items m-3,converted,
+Water,items/L (surface water),14,1000.0,items m-3,converted,
+Water,particles/L (surface water),12,1000.0,items m-3,converted,
+Water,MPs/m3 (surface water),8,1.0,items m-3,converted,
+Water,MPs/m3 (water column),6,1.0,items m-3,converted,
+Water,MP/L (surface water),4,1000.0,items m-3,converted,
+Water,"n/L (items/L, surface water)",4,1000.0,items m-3,converted,
+Water,n/L (surface water),4,1000.0,items m-3,converted,
+Water,particles/m3 (water column),4,1.0,items m-3,converted,
+Water,"MPs/m3 (river water, 3-5 m depth; mean +/- SD of n = 3 replicates per station)",3,1.0,items m-3,converted,
+Water,"MP/L (water, microscopy count)",2,1000.0,items m-3,converted,
+Water,MPs/L (surface water),2,1000.0,items m-3,converted,
+Water,MPs/L (water column),2,1000.0,items m-3,converted,
+Water,MPs/m3 (water),2,1.0,items m-3,converted,
+Water,"items/100,000 L of river water (= items per 100 m3; as reported)",2,0.01,items m-3,converted,
+Water,items/L (water),2,1000.0,items m-3,converted,
+Water,particles/L (river surface water),2,1000.0,items m-3,converted,
+Water,MP particles/L (water column; fibers + fragments combined; control-corrected),1,1000.0,items m-3,converted,
+Water,"MP/L (items per litre, surface water; 20 um mesh fraction)",1,1000.0,items m-3,converted,
+Water,"MP/L (items per litre, surface water; 250 um mesh fraction)",1,1000.0,items m-3,converted,
+Water,MP/L (surface water; total MP count per 1 L sample),1,1000.0,items m-3,converted,
+Water,MP/L (water),1,1000.0,items m-3,converted,
+Water,MP/m3 (river water),1,1.0,items m-3,converted,
+Water,MP/m3 (surface water),1,1.0,items m-3,converted,
+Water,MP/m3 (surface water; highest confluence site mean),1,1.0,items m-3,converted,
+Water,MPs/L (estuarine coastal water),1,1000.0,items m-3,converted,
+Water,MPs/L (water),1,1000.0,items m-3,converted,
+Water,"MPs/m3 (estuarine water, 3-5 m depth; mean +/- SD of n = 3 replicates per station)",1,1.0,items m-3,converted,
+Water,MPs/m3 (river water),1,1.0,items m-3,converted,
+Water,items/L (bottom water),1,1000.0,items m-3,converted,
+Water,items/L (river water),1,1000.0,items m-3,converted,
+Water,"items/L (surface water, suspended microplastics)",1,1000.0,items m-3,converted,
+Water,items/L (surface+bed water),1,1000.0,items m-3,converted,
+Water,"items/m3 (n/m3, surface water)",1,1.0,items m-3,converted,
+Water,"items/m3 (stream surface water; total MPs = microfibres + microparticles; approximate author-stated values: ~1e7 in February, 3e7-6e7 in June)",1,1.0,items m-3,converted,
+Water,"items/m3 (surface water, Bay of Asuncion)",1,1.0,items m-3,converted,
+Water,"items/m3 (surface water, filtered bulk-water samples)",1,1.0,items m-3,converted,
+Water,"items/m3 (surface water; total plastic items, of which up to 91.7% were microplastics)",1,1.0,items m-3,converted,
+Water,items/m3 (water),1,1.0,items m-3,converted,
+Water,items/mL (river water),1,1000000.0,items m-3,converted,
+Water,items/mL (stream water),1,1000000.0,items m-3,converted,
+Water,microplastic particles per 300 L (surface water),1,3.333333333333333,items m-3,converted,
+Water,microplastics/m3 (water column),1,1.0,items m-3,converted,
+Water,"n L-1 (items per litre of surface water; measured/observed, not modelled)",1,1000.0,items m-3,converted,
+Water,"n/L (surface water, suspected microplastics)",1,1000.0,items m-3,converted,
+Water,n/m3 (surface water),1,1.0,items m-3,converted,
+Water,"n/m3 (surface water, monthly means)",1,1.0,items m-3,converted,
+Water,n/ml (water),1,1000000.0,items m-3,converted,
+Water,"p/m3 (river water, dry season)",1,1.0,items m-3,converted,
+Water,"p/m3 (river water, wet season)",1,1.0,items m-3,converted,
+Water,"particles (MPs)/L (river water, 0-20 cm depth)",1,1000.0,items m-3,converted,
+Water,particles (n)/m3 (water column); mean_conc cell holds the reported MEDIAN,1,1.0,items m-3,converted,
+Water,"particles per million litres (PPML), surface water",1,0.001,items m-3,converted,
+Water,"particles.L-1 (items/L) of riverine surface water; min/max are SITE MEANS of four 10 L replicates (+/- SD), overall mean is the across-site mean +/- SD",1,1000.0,items m-3,converted,
+Water,particles/100 L (surface water),1,10.0,items m-3,converted,
+Water,particles/50 mL (river water),1,20000.0,items m-3,converted,
+Water,particles/L (brackish water),1,1000.0,items m-3,converted,
+Water,particles/L (river water),1,1000.0,items m-3,converted,
+Water,"particles/L (surface freshwater; min=downstream mean, max=upstream mean)",1,1000.0,items m-3,converted,
+Water,"particles/L (surface water, pre-monsoon)",1,1000.0,items m-3,converted,
+Water,"particles/L (whole surface water, spot samples)",1,1000.0,items m-3,converted,
+Water,"particles/m3 (estuarine water column, 20-30 cm below surface)",1,1.0,items m-3,converted,
+Water,particles/m3 (river and reservoir water),1,1.0,items m-3,converted,
+Water,particles/m3 (river water),1,1.0,items m-3,converted,
+Water,"particles/m3 (surface water, 0.33-5 mm, Manta net)",1,1.0,items m-3,converted,
+Water,"particles/m3 (surface water, 44 um-5 mm, pump)",1,1.0,items m-3,converted,
+Water,"particles/m3 (surface water, >=20 um)",1,1.0,items m-3,converted,
+Water,particles/m3 (water),1,1.0,items m-3,converted,
+Water,particles/mL (surface water),1,1000000.0,items m-3,converted,
+Water,pieces/L (surface water),1,1000.0,items m-3,converted,
+Water,"pieces/L (whole water column, 0-6 m; particle COUNT basis)",1,1000.0,items m-3,converted,
+Water,x10^-2 items/L (surface water),1,10.0,items m-3,converted,
+Water,"particles/L (surface water; 1000 mL filtered per replicate - authors report bare counts, the per-litre basis comes from the Methods and is not printed on the table)",3,,(not converted),excluded,not_normalised
+Water,"particles/kg dry weight (dw) of river SUSPENDED PARTICULATE MATTER (SPM) - a per-mass-of-SPM basis, NOT particles per m3 or per L of water",3,,(not converted),excluded,per_spm_mass
+Water,"g/km2 (surface water, manta net) - MASS per area, not particle counts",1,,(not converted),excluded,per_area
+Water,"items/L (surface + bottom water, anthropogenic particles)",1,,(not converted),excluded,not_microplastic
+Water,items/L (surface water; SYNTHETIC/PLASTIC ONLY = petroleum-based microfibres + MP fragments; natural cellulose-based microfibres excluded),1,,(not converted),excluded,partial_subset
+Water,items/km2 (water),1,,(not converted),excluded,per_area
+Water,items/m3 (surface water) - unit taken from Fig. 3 / Fig. 8 y-axis; NO numeric abundance reported,1,,(not converted),excluded,no_value_report
+Water,"mg/m3 (surface water, mass-based pyr-GC-MS)",1,,(not converted),excluded,mass_based
+Water,"mg/m3 (water, filter net 300 um)",1,,(not converted),excluded,mass_based
+Water,microfibers/m3 (water),1,,(not converted),excluded,partial_subset
+Water,"microplastics/m3 (water column, microfibres excluded)",1,,(not converted),excluded,partial_subset
+Water,"particles per sample (counts, NOT normalized to volume)",1,,(not converted),excluded,not_normalised
+Water,particles/km2 (surface water),1,,(not converted),excluded,per_area
+Water,particles/sample (surface water),1,,(not converted),excluded,not_normalised
+Water,"pieces/km2 (surface water, neuston net)",1,,(not converted),excluded,per_area
+Water,total counts only (91 MP in 9 water samples; not normalized),1,,(not converted),excluded,not_normalised
+Water,"ug PE / mg dry suspended particulate matter (MASS-based TED-GC/MS content, 500-100 um fraction) - NOT particle counts, NOT per water volume",1,,(not converted),excluded,mass_based
+Water,"ug PE / mg dry suspended particulate matter (MASS-based TED-GC/MS content, <100 um fraction) - NOT particle counts, NOT per water volume",1,,(not converted),excluded,mass_based
+Water,,106,,(not converted),no_unit_metadata,
+,,2,,(not converted),no_unit_metadata,

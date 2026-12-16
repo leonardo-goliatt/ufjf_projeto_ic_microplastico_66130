@@ -6,8 +6,8 @@ DATA_PROCESSED = RAIZ / "data" / "processed"
 RESULTS = RAIZ / "results"
 
 ARQUIVOS = {
-    "A": DATA_RAW / "base_a_mendeley.xlsx",
-    "B": DATA_RAW / "base_b_durum.xlsx",
+    "A": DATA_RAW / "base_a_pooled_283.csv",
+    "B": DATA_RAW / "base_b_durum.csv",
     "C": DATA_RAW / "base_c_hartz.csv",
 }
 

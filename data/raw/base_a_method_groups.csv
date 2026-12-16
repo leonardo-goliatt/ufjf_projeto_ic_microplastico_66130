@@ -1,0 +1,21 @@
+Field,Analysis group,n rows,Example source strings
+Digestion,Acid,2,aqua regia (HCl:HNO3 3:1)
+Digestion,Alkaline (KOH/NaOH),33,KOH  | 30% KOH:NaClO (1:1)  | 10% KOH  | potassium hydroxide (KOH) and wet peroxidation
+Digestion,H2O2 / Fenton,266,Hydrogen Peroxide | wet peroxide oxidation(0.05 M Fe(II) solution+ H2O2; 30%) | H2O2 | 30 % H2O2
+Digestion,Not reported,0,
+Digestion,Other/unspecified,55,Sonication |  30% NaCl solution | Wet peroxide oxidation method catalyzed by a 0.05 M Iron (II) solution | Moist peroxide and a 0.05 M iron(II) solution
+Density separation,CaCl2,3,CaCl2 |  CaCl2 | CaCl2 solution (1.5 g/cm3)
+Density separation,NaCl,199,NaCl | Ferrous Sulphate and Sodium Chloride | sodium chloride | NaCl solution
+Density separation,NaI,24,NaI | sodium iodide  |  NaI | sodium iodide (2.6 g cm−3)
+Density separation,Not reported,0,
+Density separation,Other salt,7,zinc chloride | sodium polytungstate (3Na2WO4 · 9WO3 · H2O) solution of 1.6 g/cm3 density | zinc chloride (933.3 g L−1; density 1.6 g cm−3) | zinc chloride solution (ρ = 1.6 g mL–1)
+Density separation,Other/unspecified,64,potassium formate | hypersaline solution (1.23 g/L) | sodium tungstate dihydrate(Na2WO4·2H2O) | oil extraction
+Density separation,ZnCl2,63,ZnCl | ZnCl2 | ZnCl2 solution | ZnCl2 1.7 kg L−1 
+Polymer identification,ATR-FTIR,102,ATR-FTIR | ATR FT-IR | ATR- FT-IR | ATR–FTIR
+Polymer identification,FTIR (unspecified),149, μ-FTIR | FTIR | FTIR+Micro-Raman Spectroscopy | μFTIR
+Polymer identification,None / visual only,17,Nile Red staining and fluorescent microscopy | none (visual identification only) | not identified (visual only) | not identified (visual; hot-needle test on 10%)
+Polymer identification,Not reported,0,
+Polymer identification,Other/unspecified,20,μ-FT-IR | scanning electron microscopy | FT-IR | Scanning Electron Microscope
+Polymer identification,Pyr-GC/MS,7,Py-GC-MS | pyrolysis GC-MS | pyrolysis-GC/MS | Py-GC-MS (mass-based)
+Polymer identification,Raman,45,micro-Raman spectroscopy | Raman spectrometer | Raman Spectroscopy | Raman microspectroscopy
+Polymer identification,micro-FTIR,74,µFTIR |  µ-FTIR | ATR-FTIR & micro-FTIR (Bruker); pyrolysis GC-MS | micro-FTIR (Nicolet iN10) + ATR-FTIR

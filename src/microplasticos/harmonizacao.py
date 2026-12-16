@@ -33,10 +33,10 @@ def _finalizar(df: pd.DataFrame, base: str, exclusoes: list) -> pd.DataFrame:
 def ler_base_a(exclusoes: list) -> pd.DataFrame:
     """Base A: meta-análise global de rios (Mendeley Data).
 
-    Usa a aba Pooled_283, observações já harmonizadas em itens/m3.
+    Usa a aba Pooled_283 convertida para CSV, observações em itens/m3.
     Concentração: coluna 'Mean Conc'. Malha: 'mesh_um'.
     """
-    bruto = pd.read_excel(ARQUIVOS["A"], sheet_name="Pooled_283")
+    bruto = pd.read_csv(ARQUIVOS["A"], low_memory=False)
     df = pd.DataFrame({
         "estudo": bruto["Article"],
         "sitio": bruto["River"].astype(str) + " | " + bruto["Sites"].astype(str),
@@ -56,7 +56,7 @@ def ler_base_b(exclusoes: list) -> pd.DataFrame:
     Concentração padronizada em partículas/L, convertida para itens/m3
     multiplicando por 1000. Malha: limite inferior 'x1M_um'.
     """
-    bruto = pd.read_excel(ARQUIVOS["B"], sheet_name="Urban Runoff MP Database")
+    bruto = pd.read_csv(ARQUIVOS["B"], low_memory=False)
     df = pd.DataFrame({
         "estudo": bruto["Author (s) and Publication Year"],
         "sitio": bruto["Sampling location"],

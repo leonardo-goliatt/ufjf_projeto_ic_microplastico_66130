@@ -31,6 +31,8 @@ def curva_adaptacao(modelo_treinado, X, y, repeticoes: int = 50) -> pd.DataFrame
 
     rng = np.random.default_rng(SEMENTE)
     linhas = []
+    if hasattr(X, "iloc"):
+        X = X.reset_index(drop=True)
     y = np.asarray(y)
     for k in PONTOS_ADAPTACAO:
         erros = []
@@ -43,8 +45,8 @@ def curva_adaptacao(modelo_treinado, X, y, repeticoes: int = 50) -> pd.DataFrame
             mascara = np.ones(len(y), dtype=bool)
             mascara[indices] = False
             adaptado = ReferenciaRecalibracaoIntercepto(modelo_treinado)
-            adaptado.fit(X[indices], y[indices])
-            previsto = adaptado.predict(X[mascara])
+            adaptado.fit(X.iloc[indices] if hasattr(X, "iloc") else X[indices], y[indices])
+            previsto = adaptado.predict(X.iloc[mascara] if hasattr(X, "iloc") else X[mascara])
             erros.append(metricas(y[mascara], previsto)["mae_log"])
         linhas.append({
             "pontos_locais": k,

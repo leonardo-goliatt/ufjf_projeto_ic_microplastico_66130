@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+openpyxl>=3.1
+matplotlib>=3.8
+shap>=0.44
+# tabpfn>=2.0  # opcional, instalar quando o bolsista for comparar
